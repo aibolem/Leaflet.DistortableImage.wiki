@@ -2,6 +2,16 @@
 
 https://aibolem.github.io/Leaflet.DistortableImage/examples/
 
+OBS! justeringen pågår ...
+
+ჼ჻iᵸ° Д'ARbÆт         
+
+🏞Ю̈Л̈Ҩ ԂӠ'ßiᵸ"ҨҔᵸივდԂ
+
+jobbet pågår ... dock vet ej när bli klart, då gör jag det själv 😏
+
+mjau! 
+
 ![image](https://github.com/user-attachments/assets/1d07055b-3d9a-4094-9b33-e982a0154a24)
 
 ![image](https://github.com/user-attachments/assets/34df71c6-e97d-497a-81d4-7d6009590c49)
