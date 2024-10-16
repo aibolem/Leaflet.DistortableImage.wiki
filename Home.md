@@ -8,6 +8,8 @@ OBS! justeringen pågår ...
 
 🏞Ю̈Л̈Ҩ ԂӠ'ßiᵸ"ҨҔᵸივდԂ
 
+Љ
+
 jobbet pågår ... dock vet ej när bli klart, då gör jag det själv 😏 ... *g₽yӠოЯ [ДРузиЯ] sömnar i fred* ... 
 
 mjau! 
