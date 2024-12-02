@@ -22,6 +22,10 @@ https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect.html
 
 ![image](https://github.com/user-attachments/assets/ade29311-9b7c-4fc3-b478-62b05b1be2e3)
 
+https://aibolem.github.io/Leaflet.DistortableImage/debug/pixelorigin.html
+
+"Montblank в тумане"  ...
+
 https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect3.html
 
 ![image](https://github.com/user-attachments/assets/8f5af37c-8b1c-4e8e-a09e-dfab9e61470e)
@@ -48,3 +52,6 @@ https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html
 
 ![image](https://github.com/user-attachments/assets/afeb267d-bd56-4f24-88ed-4ddcad39b43b)
 
+https://aibolem.github.io/Leaflet.DistortableImage/assets/icons/symbol/sprite.symbol.html
+
+![image](https://github.com/user-attachments/assets/d2d4bdbf-9ce6-4354-ab26-c8df0deac94e)
