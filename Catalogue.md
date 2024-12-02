@@ -4,7 +4,11 @@
 
 https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect2.html
 
+![image](https://github.com/user-attachments/assets/ae2ee263-5296-4719-8568-3f82284de992)
+
 https://aibolem.github.io/Leaflet.DistortableImage/examples/select.html
+
+![image](https://github.com/user-attachments/assets/4e0d906b-7580-41da-ad9a-55dbb6861fef)
 
 https://aibolem.github.io/Leaflet.DistortableImage/examples/mapknitter.html
 
@@ -14,11 +18,9 @@ very list of mapknitter maps link
 
 https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect.html
 
+"Montblank в тумане" гОвориЛ d'ჼАРрА ✒ про белые 🎞 кадры просветившиеся так сказать ... просветлённые другое ...
+
 ![image](https://github.com/user-attachments/assets/ade29311-9b7c-4fc3-b478-62b05b1be2e3)
-
-https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect2.html
-
-![image](https://github.com/user-attachments/assets/5318fffe-3e62-4991-b1e0-f1f60b5ed8e3)
 
 https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect3.html
 
