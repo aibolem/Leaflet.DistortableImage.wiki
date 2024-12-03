@@ -1,6 +1,11 @@
 [Welcome to the mapknitter wiki!
 ](https://github.com/aibolem/mapknitter/wiki/)
 
+https://archive.org/download/mapknitter-1733246042078
+
+https://archive.org/details/2-n_20241202
+
+https://archive.org/details/dbrein_tt_n
 
 
 https://aibolem.github.io/mapknitter/app/views/map/leaflet.html
