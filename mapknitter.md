@@ -1,6 +1,8 @@
 [Welcome to the mapknitter wiki!
 ](https://github.com/aibolem/mapknitter/wiki/)
 
+https://archive.org/download/mapknitter-1733248749645
+
 https://archive.org/download/mapknitter-1733246042078
 
 https://archive.org/details/2-n_20241202
