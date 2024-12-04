@@ -40,3 +40,11 @@ var imageBounds=[
 var imageLayer=L.imageOverlay(imageUrl,imageBounds).addTo(map);
 //imageLayer.setOpacity( 0.5);
 ```
+
+
+# OR
+
+```
+L.imageOverlay(imageUrl, imageBounds, {opacity: 0.5}).addTo(map);
+
+```
