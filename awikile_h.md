@@ -26,3 +26,17 @@ useEffect(() => {
 
 https://github.com/publiclab/Leaflet.DistortableImage/issues/1391
 
+# [Opacity](https://stackoverflow.com/questions/39117678/setting-image-transparency-using-leaflet)
+
+```
+function imageStyle(){
+
+        return{ opacity:0.5,}   
+                }       
+var imageBounds=[
+ [-22.0,22.5],
+ [-26.18,25.452]
+ ]
+var imageLayer=L.imageOverlay(imageUrl,imageBounds).addTo(map);
+//imageLayer.setOpacity( 0.5);
+```
