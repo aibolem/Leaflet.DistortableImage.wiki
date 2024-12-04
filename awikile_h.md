@@ -15,7 +15,8 @@ Existing pages so far:
 
 https://www.wrld3d.com/wrld.js/v0.1.1335/docs/leaflet/L.ImageOverlay/
 
-```useEffect(() => {
+```
+useEffect(() => {
       if (map && layer) {
         layer.addTo(map);
         layer.setOpacity(0.7);
