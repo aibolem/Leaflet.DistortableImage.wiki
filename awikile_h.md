@@ -9,3 +9,19 @@ Existing pages so far:
 * [[awikile_h SVG Icon System]]
 * [[awikile_h Testing]]
 * [[awikile_h Toolbar Actions and Keybindings]]
+
+
+```var imageBounds=[```
+
+https://www.wrld3d.com/wrld.js/v0.1.1335/docs/leaflet/L.ImageOverlay/
+
+```useEffect(() => {
+      if (map && layer) {
+        layer.addTo(map);
+        layer.setOpacity(0.7);
+      }
+    }, [layer]);
+```
+
+https://github.com/publiclab/Leaflet.DistortableImage/issues/1391
+
