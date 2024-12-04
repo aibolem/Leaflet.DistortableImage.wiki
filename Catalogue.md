@@ -55,3 +55,9 @@ https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html
 https://aibolem.github.io/Leaflet.DistortableImage/assets/icons/symbol/sprite.symbol.html
 
 ![image](https://github.com/user-attachments/assets/d2d4bdbf-9ce6-4354-ab26-c8df0deac94e)
+
+# Catalogue by 📆 dates
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect3.html
+
+![image](https://github.com/user-attachments/assets/5cf4dfab-94e9-4a2e-8693-bb5f3e9b4dc3)
