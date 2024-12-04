@@ -61,3 +61,10 @@ https://aibolem.github.io/Leaflet.DistortableImage/assets/icons/symbol/sprite.sy
 https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect3.html
 
 ![image](https://github.com/user-attachments/assets/5cf4dfab-94e9-4a2e-8693-bb5f3e9b4dc3)
+
+
+20241204 16:16
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect5.html
+
+![image](https://github.com/user-attachments/assets/b96db899-3aa9-486c-b8aa-e35f13eb3be6)
