@@ -68,3 +68,23 @@ https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect3.html
 https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect5.html
 
 ![image](https://github.com/user-attachments/assets/b96db899-3aa9-486c-b8aa-e35f13eb3be6)
+
+
+20241205 20:19
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect.html
+
+![image](https://github.com/user-attachments/assets/fc1c8415-8605-46ba-a172-8bfc0d0aacb3)
+
+20241205 20:20
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect.html
+![image](https://github.com/user-attachments/assets/2c7ed6af-974a-4a30-ada0-a3b45636be66)
+
+
+20241205 20:21
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect.html
+![image](https://github.com/user-attachments/assets/41d9f307-e108-4bc0-af83-820b62cc0e5f)
+
+
