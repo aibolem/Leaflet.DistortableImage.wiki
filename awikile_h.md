@@ -42,9 +42,64 @@ var imageLayer=L.imageOverlay(imageUrl,imageBounds).addTo(map);
 ```
 
 
-# OR
+# OR: https://stackoverflow.com/questions/61954320/how-to-modify-the-opacity-from-an-image-in-my-leaflet-code
 
 ```
 L.imageOverlay(imageUrl, imageBounds, {opacity: 0.5}).addTo(map);
 
 ```
+
+
+not any code was usefull untill now 20241205 20:47, about default img layer opacity, but like always we will do something ...
+
+
+https://gis.stackexchange.com/questions/458932/leaflet-image-overlay-align-with-pixel-coordinates-on-map
+
+```
+var imageOverlay = L.imageOverlay(this.imageUrl, this.projectBoundary.getBounds(), {
+      opacity: 0.8,
+      interactive: true
+      }).addTo(this.map);
+
+    var draggableOverlay = new L.Draggable(imageOverlay._image);
+      draggableOverlay.enable();
+```
+
+# Issue 311: https://github.com/publiclab/Leaflet.DistortableImage/issues/311
+
+https://github.com/aibolem/Leaflet.DistortableImage/blob/c2bf3def17149735ab5790ae5f4a09fa9be513eb/src/edit/DistortableImage.Edit.js#L294-L303
+
+
+```
+ _toggleTransparency: function() { 
+   var image = this._overlay._image, 
+     opacity; 
+  
+   this._transparent = !this._transparent; 
+   opacity = this._transparent ? this.options.opacity : 1; 
+  
+   L.DomUtil.setOpacity(image, opacity); 
+   image.setAttribute("opacity", opacity); 
+ }, 
+```
+
+https://github.com/aibolem/Leaflet.DistortableImage/blob/c2bf3def17149735ab5790ae5f4a09fa9be513eb/src/edit/DistortableImage.EditToolbar.js#L12-L26
+
+```
+  ToggleTransparency = EditOverlayAction.extend({ 
+    options: { 
+      toolbarIcon: { 
+        html: '<i class="material-icons md-18">opacity</i>', 
+        tooltip: 'Toggle Transparency' 
+      } 
+    }, 
+  
+    addHooks: function() { 
+      var editing = this._overlay.editing; 
+  
+      editing._toggleTransparency(); 
+      this.disable(); 
+    } 
+ }), 
+```
+
