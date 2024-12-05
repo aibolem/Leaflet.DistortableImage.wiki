@@ -88,3 +88,31 @@ https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect.html
 ![image](https://github.com/user-attachments/assets/41d9f307-e108-4bc0-af83-820b62cc0e5f)
 
 
+20241205 21:51
+
+changed 💱 position
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect.html
+
+
+![image](https://github.com/user-attachments/assets/65dba7bc-6d71-4d44-9146-900c266a2fba)
+
+
+
+20241205 21:51
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect.html
+
+
+![image](https://github.com/user-attachments/assets/0b9396d9-4ebd-4641-b8ff-378139374e1c)
+
+
+```
+Latitude: 48.853158
+Longitude: 2.346189
+
+```
+
+https://www.webapps.nwfsc.noaa.gov/data/map
+![image](https://github.com/user-attachments/assets/1f0aea49-df0b-468c-92db-e79e5b2c92d7)
+
