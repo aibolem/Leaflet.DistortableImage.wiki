@@ -116,3 +116,7 @@ Longitude: 2.346189
 https://www.webapps.nwfsc.noaa.gov/data/map
 ![image](https://github.com/user-attachments/assets/1f0aea49-df0b-468c-92db-e79e5b2c92d7)
 
+
+blob:https://aibolem.github.io/665dc6c8-e6cb-4564-89f3-3697003179b1
+
+blob:https://aibolem.github.io/87f33432-bdf4-499c-ab0a-a6a7c13404e4
