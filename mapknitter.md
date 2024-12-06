@@ -5,6 +5,14 @@ https://archive.org/download/mapknitter-1733248749645
 
 https://archive.org/download/mapknitter-1733246042078
 
+https://archive.org/download/t_db_map/t_db_map.png
+
+https://archive.org/download/dbrein_tt_n/dbrein_tt_n.png
+
+https://archive.org/download/2-n_20241202/2_n.png
+
+https://ia800104.us.archive.org/23/items/2-n_20241202/2_n.png
+
 https://archive.org/details/2-n_20241202
 
 https://archive.org/details/dbrein_tt_n
