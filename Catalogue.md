@@ -141,3 +141,17 @@ https://archive.org/details/2-n_20241202
 districts
 
 https://archive.org/details/t_db_map
+
+
+20241206 12:08
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html
+
+https://archive.org/details/mapknitter-1733482981111
+
+https://archive.org/download/mapknitter-1733482981111
+
+
+![image](https://github.com/user-attachments/assets/935bb6db-8c5f-4207-b882-4608679ba1fe)
+
+    <a href="https://aibolem.github.io/Leaflet.DistortableImage/examples/archive?json=https://archive.org/download/mapknitter-1733482981111">Aibolem_barionleg</a><br/>
