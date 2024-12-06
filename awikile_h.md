@@ -103,3 +103,12 @@ https://github.com/aibolem/Leaflet.DistortableImage/blob/c2bf3def17149735ab5790a
  }), 
 ```
 
+
+https://github.com/Esri/esri-leaflet/issues/747
+
+https://github.com/nwfsc-fram/warehouse/blob/master/server/app/view2/view2.js#L562
+
+And we have a bunch of layers : https://www.nwfsc.noaa.gov/data/map
+
+![image](https://github.com/user-attachments/assets/ee6d10fe-ba18-4158-954b-1aa5b5b33312)
+
