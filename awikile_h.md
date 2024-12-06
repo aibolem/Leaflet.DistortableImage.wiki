@@ -112,3 +112,15 @@ And we have a bunch of layers : https://www.nwfsc.noaa.gov/data/map
 
 ![image](https://github.com/user-attachments/assets/ee6d10fe-ba18-4158-954b-1aa5b5b33312)
 
+
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/parisel.html
+
+
+
+![image](https://github.com/user-attachments/assets/213da420-a4b8-4c55-8e48-0434f23c1f1d)
+
+
+
+Latitude: 48.856301
+Longitude: 2.321205
