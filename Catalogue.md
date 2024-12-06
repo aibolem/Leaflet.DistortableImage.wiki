@@ -155,3 +155,15 @@ https://archive.org/download/mapknitter-1733482981111
 ![image](https://github.com/user-attachments/assets/935bb6db-8c5f-4207-b882-4608679ba1fe)
 
     <a href="https://aibolem.github.io/Leaflet.DistortableImage/examples/archive?json=https://archive.org/download/mapknitter-1733482981111">Aibolem_barionleg</a><br/>
+
+
+20241206 16:46
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html
+
+
+![image](https://github.com/user-attachments/assets/14f1a4af-961c-42c9-9bce-9b7cc861f31b)
+
+klistrad på
+
+mapknitter-605_3410_1483.json
