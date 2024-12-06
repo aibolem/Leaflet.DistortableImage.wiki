@@ -120,3 +120,24 @@ https://www.webapps.nwfsc.noaa.gov/data/map
 blob:https://aibolem.github.io/665dc6c8-e6cb-4564-89f3-3697003179b1
 
 blob:https://aibolem.github.io/87f33432-bdf4-499c-ab0a-a6a7c13404e4
+
+
+
+20241206 11:08
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html
+
+![image](https://github.com/user-attachments/assets/9c893a33-07c9-4e27-ab40-49d9c64104e5)
+
+
+hjärnvägen
+
+https://archive.org/details/dbrein_tt_n
+
+railway map
+
+https://archive.org/details/2-n_20241202
+
+districts
+
+https://archive.org/details/t_db_map
