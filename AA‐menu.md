@@ -1,6 +1,12 @@
 https://github.com/aibolem/Leaflet.DistortableImage/wiki/
 
 
+[«Мойдодыр» Корней Чуковский - читать текст](https://www.chukfamily.ru/kornei/tales/mojdodyr)
+
+
+https://www.youtube.com/watch?v=izZEyB3i66A
+
+![image](https://github.com/user-attachments/assets/401897d3-6de8-4a12-a70e-3b41c9d6b425)
 
 
 
