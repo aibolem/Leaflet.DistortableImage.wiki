@@ -167,3 +167,23 @@ https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html
 klistrad på
 
 mapknitter-605_3410_1483.json
+
+___
+___
+
+20241207 14:12
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html
+
+opacity 20 på dbrhain & n_2 40 är opacity && 100 opacity 💯 på det Urban district ... nånting så ... rekomenderar att kontakta mig och explorera det sammans, så vie så Leo de Vinçis peckat grej är det ... sånt folkgenerationet utan etwas intresset? vilket époque drev ni då ? 👻 
+
+![image](https://github.com/user-attachments/assets/80113cd3-a6fa-4c62-92be-6db6bb193c4a)
+
+klistrad på
+
+mapknitter-1733510043779.json
+
+
+liten e-👻
+
+[🔗 e-👻 led stora 🥂 fötter](https://ecohomica.rf.gd/)
