@@ -24,6 +24,8 @@ https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html
 
 https://aibolem.github.io/Leaflet.DistortableImage/examples/archiveblondon.html
 
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archivemosicabar.html
+
 ძ ღRenoir-by-Arte-Fino   Renoir_painting_Claude_Monet_Reading_ბ₽olY
 
 ![image](https://github.com/user-attachments/assets/9fb38337-36a6-4fee-82e7-a6822356587a)
