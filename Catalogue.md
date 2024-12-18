@@ -270,3 +270,10 @@ https://github.com/barionleg/planetiler-demo/wiki
 
 https://barionleg.github.io/planetiler-demo/#18.34/48.850755/2.346051
 
+best att justera 28oomcsira.png image
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archiveII.html
+
+
+![image](https://github.com/user-attachments/assets/2fdbacbf-4a07-4fe1-a038-6a0e6730cc5b)
+
