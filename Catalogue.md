@@ -245,8 +245,25 @@ old coordinates:  [48.849717, 2.34967], 10);
 
 close, but not enought: [48.850755, 2.346051], 10
 
+[48.850838, 2.345538], 10
 
-new center: 48.850832  2.345517
+![image](https://github.com/user-attachments/assets/66cf14aa-7430-46ea-b369-d9b90e738549)
+![image](https://github.com/user-attachments/assets/e7be3a0b-1d53-496a-8a8d-971b0649bd49)
+
+48.85172, 2.344763
+
+![image](https://github.com/user-attachments/assets/1f246949-2880-43bb-833a-058ceb5d5cd7)
+![image](https://github.com/user-attachments/assets/f2135c8f-8fb9-4a3e-96f3-993ae6e05b8f)
+
+
+48.852202, 2.344412
+
+![image](https://github.com/user-attachments/assets/d661a664-6acc-48e9-b2b8-3bea80bb0cc4)
+![image](https://github.com/user-attachments/assets/098e33b4-5f46-4a23-a81d-45feaf00eeef)
+
+
+
+
 
 
 
