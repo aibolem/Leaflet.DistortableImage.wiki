@@ -266,5 +266,7 @@ https://archive.org/download/mapknitter-1734510269237
 
 https://www.coordonnees-gps.fr/
 
+https://github.com/barionleg/planetiler-demo/wiki
 
+https://barionleg.github.io/planetiler-demo/#18.34/48.850755/2.346051
 
