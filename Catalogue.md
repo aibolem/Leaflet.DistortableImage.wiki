@@ -243,6 +243,8 @@ old coordinates:  [48.849717, 2.34967], 10);
 
 ![image](https://github.com/user-attachments/assets/c7fbf522-041b-4562-84cc-1eb172447f33)
 
+close, but not enought: [48.850755, 2.346051], 10
+
 
 new center: 48.850832  2.345517
 
