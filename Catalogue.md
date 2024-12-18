@@ -229,3 +229,15 @@ https://barionleg.github.io/leaflet.control.opacity/p.html
 https://barionleg.github.io/leaflet.control.opacity/b-inde7.html
 
 ![image](https://github.com/user-attachments/assets/80899b97-c6e6-4649-8243-5336c0296f8b)
+
+
+
+https://archive.org/details/28oomcsira
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archiveII.html
+
+https://archive.org/details/28oomcsira
+
+new center: 48.850832  2.345517
+
+old coordinates:  [48.849717, 2.34967], 10);
