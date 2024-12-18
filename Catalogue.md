@@ -238,6 +238,14 @@ https://aibolem.github.io/Leaflet.DistortableImage/examples/archiveII.html
 
 https://archive.org/details/28oomcsira
 
-new center: 48.850832  2.345517
 
 old coordinates:  [48.849717, 2.34967], 10);
+
+![image](https://github.com/user-attachments/assets/c7fbf522-041b-4562-84cc-1eb172447f33)
+
+
+new center: 48.850832  2.345517
+
+
+
+
