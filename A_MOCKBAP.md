@@ -5,7 +5,14 @@ https://github.com/aibolem/Leaflet.DistortableImage/wiki/A_MOCKBAP
 
 created by https://aibolem.github.io/Leaflet.DistortableImage/examples/archivemosicabar.html
 
+Cloude Monet by RenoIR 
+
 ![image](https://github.com/user-attachments/assets/d624c92b-04bc-43c5-8029-ff350ad834f7)
+
+his newspaper perfectly pass a roude on map, even his siluet is simetric to MOCKBAPEKA fluid / river of Moscow ...
+
+![image](https://github.com/user-attachments/assets/cb4cccf9-5a62-4e50-9a7a-2670bd9f7eb5)
+
 
 mapknitter JSON file will be uPploaded as well on webarchive https://archive.org/details/mapknitter-1739821792644
 
