@@ -16,6 +16,9 @@ mappknitter effectet: https://github.com/aibolem/Leaflet.DistortableImage/wiki/A
 ![image](https://github.com/user-attachments/assets/0e03106b-6670-425b-b23d-0de9f926708a)
 
 för att nå det samma efektet på kartan öppna kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk mk i archivet, altså slå på det [Archive kartan](https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html) downloaded [mappkitter](https://github.com/aibolem/Leaflet.DistortableImage/blob/gh-pages/examples/AMOCKBAP/mapknitter-1739821792644.json) .JSON file.
+du vill se RenoIR bildet Clou Monet med tiddning N3BECTNR; klick på bild och ställ opacity till 60, sedan klick på låset och enjoy! Nu kan du ändra storleck av det map ... om du vill se permanent mapp kartan då vänta innan jag kodar det och lägger uR ...
+
+TACK!
 
 otroligt att mitt sjätte opPÄ eller från mitt åsiktet barbar vilkets barჼbarn är jag i sjätte generation hette sjöman och läckareჼ JASON, med vilkets skeppet kommit till KOLKHIDA TAok länet BARDOS SKLJAROS {ni kan läsa [Isteriet av det filmscenarion i BiThovgrafiska Morseet på bott шики scenarioჼ](https://en.wikipedia.org/wiki/Bardas_Skleros) O.B.S. det scenario beskriver sagan från STARWORS kallade efterspellade Mithologiet av det *СТАЯR ДВАРg©* }, grundare av mitt byn i Georgien; då vid Soviet tiden plockas så kallad ROSE TEE, ЧÅN ЧАЙ ЧÆ©; Intressant att jag skaffat det Mendelёv P TbIiCS чøი, så kallad [326 OCH BEYONd 00](https://github.com/aibolem/00/wiki/gori_2), då upp till 400 Chemiska Elementer med Isotopbehavior är redan klartbeskrivet, kodad i P TABLE av mig, öpen ibml, vilka elementer bli uppfinnat på BIG ADRON COLLAIDER, TEWATRON och på det linknande stormaskiner vid ÅR 3333, beräknad datan av det AI. 
 
