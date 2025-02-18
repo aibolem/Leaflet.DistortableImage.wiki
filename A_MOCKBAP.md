@@ -20,6 +20,8 @@ as well on github
 
 K:\OFFWeb\metromaps
 
+to get same effect on map read: https://github.com/aibolem/Leaflet.DistortableImage/wiki/mapknitter uPpdated at 20250218
+
 Aibolem barionleg
 
 
