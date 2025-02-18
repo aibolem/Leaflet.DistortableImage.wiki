@@ -16,11 +16,19 @@ his newspaper perfectly pass a roude on map, even his siluet is simetric to MOCK
 
 mapknitter JSON file will be uPploaded as well on webarchive https://archive.org/details/mapknitter-1739821792644
 
-as well on github 
+as well on github: https://github.com/aibolem/Leaflet.DistortableImage/blob/gh-pages/examples/AMOCKBAP/mapknitter-1739821792644.json 
 
 K:\OFFWeb\metromaps
 
 to get same effect on map read: https://github.com/aibolem/Leaflet.DistortableImage/wiki/mapknitter uPpdated at 20250218
+
+# PycckuR_MHEmoNICK 
+
+Physic Chemie SKY 
+
+![PycckuR_MHEmoNICK](https://github.com/user-attachments/assets/32b03d05-c1c9-465d-bf75-abd95e036ece)
+
+
 
 Aibolem barionleg
 
