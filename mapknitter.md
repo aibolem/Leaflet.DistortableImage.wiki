@@ -1,11 +1,13 @@
 [Welcome to the mapknitter wiki!
 ](https://github.com/aibolem/mapknitter/wiki/)
 
-20250218 heute meine mutters geburtstag, sie würden 91 sein! Zum der Mutter gewidmet!
+20250218 heute meine mutters geburtstag, sie würden 91 sein! Zum der Mutter gewidmet! Så väl i mitt multikulturellt Vinstitutfamiljet, då flera unklar och tanter var språkfylologer hos Indiska, Pesiska, Rysska, Tysska, Engelska, Sumeriska, Nordisc och mm enad språckdialeckter ... frau mutter var just Tyskveten. Av mig uPpfint att så väl ÖSTERIKET eller AUSTEREICH = [Automatiska SPEECH TÅLKNING ERREICHT och på de andra planeter: AUS TER E ICH], då deitslän eller DER BUNDESREPUBLIC DEUTCHLAND släktning av Vindespubliket jag känner bra med mitt käraste vikarie kusinan, vilket missat de jour u₽pdate så kallade "Promenad till RiM" ... om hon skulle även blev Fredmakaren i MOCKBAP stad av Mocikvawebb ... från MozZARTZ, läckaren med classiskt mocik ... 
 
 Jeg kommer att tala på svenska, p.g.a. som jag upptäkt DER BUNDESREPUBLIC DEUTCHLAND [mammas yrkestal i så kallad "gox" ГОКС [Besökfreundlichbehandlingsvinstitutet], vilket menad kvinnors emansipation och besökbehandling igenom: Vinter_Nationalers_Tradition_Vin_st_it_uT"_тОЛИჼАШИ_ТАМАДАВ" och dagens ვოჯახის hАЗЕЙКА roll hos Gästfreundlich kulturer] 
 
 mappknitter av det anpassat bild av RenoIR: Cloude Monet med nyhetstiddning N3BECTNR [ИЗВЕСТИЯRლი] i hand på kartan av det Moskva [MOCKBAP] 
+
+... och nu skulle jag talas med mina vänner och vänninor och вродственников, vilke skulle redan att veta att finns ej kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk uttland, för att allt är enad vie det var skrivet innan folk kommit till det monen eller boende och vridande planett, de skickad olika parabola rörande sputnicar för att stabilisera klimatet och sedan skickades Dvargonautiljus [DBARgОННNАüтიLjus] ... 
 
 https://archive.org/details/mapknitter-1739821792644
 
