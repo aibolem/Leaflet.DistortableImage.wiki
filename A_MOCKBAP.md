@@ -22,7 +22,7 @@ K:\OFFWeb\metromaps
 
 to get same effect on map read: https://github.com/aibolem/Leaflet.DistortableImage/wiki/mapknitter uPpdated at 20250218
 
-# PycckuR_MHEmoNICK 
+# [PycckuR_MHEmoNICK ](https://archive.org/details/pyccku-r-mhemo-nick)
 
 Physic Chemie SKY 
 
