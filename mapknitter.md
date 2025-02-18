@@ -1,6 +1,23 @@
 [Welcome to the mapknitter wiki!
 ](https://github.com/aibolem/mapknitter/wiki/)
 
+20250218 heute meine mutters geburtstag, sie würden 91 sein! Zum der Mutter gewidmet!
+
+Jeg kommer att tala på svenska, p.g.a. som jag upptäkt DER BUNDESREPUBLIC DEUTCHLAND [mammas yrkestal i så kallad "gox" ГОКС [Besökfreundlichbehandlingsvinstitutet], vilket menad kvinnors emansipation och besökbehandling igenom: Vinter_Nationalers_Tradition_Vin_st_it_uT"_тОЛИჼАШИ_ТАМАДАВ" och dagens ვოჯახის hАЗЕЙКА roll hos Gästfreundlich kulturer] 
+
+mappknitter av det anpassat bild av RenoIR: Cloude Monet med nyhetstiddning N3BECTNR [ИЗВЕСТИЯRლი] i hand på kartan av det Moskva [MOCKBAP] 
+
+https://archive.org/details/mapknitter-1739821792644
+
+mappknitter effectet: https://github.com/aibolem/Leaflet.DistortableImage/wiki/A_MOCKBAP
+
+![image](https://github.com/user-attachments/assets/0e03106b-6670-425b-b23d-0de9f926708a)
+
+för att nå det samma efektet på kartan öppna kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk mk i archivet, altså slå på det [kartan](https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html) downloaded [mappkitter](https://github.com/aibolem/Leaflet.DistortableImage/blob/gh-pages/examples/AMOCKBAP/mapknitter-1739821792644.json) .JSON file.
+
+otroligt att mitt sjätte oppa eller från mitt åsiktet barbar vilkets barჼbarn är jag i sjätte generation hette sjöman och läckareჼ JASON, med vilkets skeppet kommit till KOLKHIDA TAok länet BARDOS SKLJAROS {ni kan läsa [Isteriet av det filmscenarion i BiThovgrafiska Morseet på bott шики scenarioჼ](https://en.wikipedia.org/wiki/Bardas_Skleros) O.B.S. det scenario beskriver sagan från STARWORS kallade efterspellade Mithologiet av det *СТАЯR ДВАРg©* }, grundare av mitt byn i Georgien; då vid Soviet tiden plockas så kallad ROSE TEE, ЧÅN ЧАЙ ЧÆ©; Intressant att jag skaffat det Mendelёv P TbIiCS чøი, så kallad [326 OCH BEYONd 00](https://github.com/aibolem/00/wiki/gori_2), då upp till 400 Chemiska Elementer med Isotopbehavior är redan klartbeskrivet, kodad i P TABLE av mig, öpen ibml, vilka elementer bli uppfinnat på BIG ADRON COLLAIDER, TEWATRON och på det linknande stormaskiner vid ÅR 3333, beräknad datan av det AI. 
+
+
 https://archive.org/download/mapknitter-1733248749645
 
 https://archive.org/download/mapknitter-1733246042078
