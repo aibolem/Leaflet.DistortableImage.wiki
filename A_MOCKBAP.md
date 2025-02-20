@@ -1,6 +1,37 @@
 # [Å_MOCKBAP Remembäring a times](https://github.com/aibolem/Leaflet.DistortableImage/wiki/A_MOCKBAP)
 
 
+20250220
+
+created by https://aibolem.github.io/Leaflet.DistortableImage/examples/archivemosicabar.html
+
+100% opacity
+
+![image](https://github.com/user-attachments/assets/4efba52b-2420-4bed-b02d-94bb449e49ea)
+
+60% opacity zoom 13
+
+![image](https://github.com/user-attachments/assets/3455c859-5004-41d5-a7eb-43e38f0e2c60)
+
+60% opacity zoom 15
+
+![image](https://github.com/user-attachments/assets/c31f84e1-b585-42a8-920d-c3772b5fb398)
+
+40% opacity zoom 15
+
+
+![image](https://github.com/user-attachments/assets/6fe084fa-589f-4071-9df7-a9e9769e6477)
+
+40% opacity zoom 13
+
+![image](https://github.com/user-attachments/assets/90b811c7-fcb8-44e0-847c-e0f26b6d0d58)
+
+
+___
+
+___
+
+
 https://github.com/aibolem/Leaflet.DistortableImage/wiki/A_MOCKBAP
 
 created by https://aibolem.github.io/Leaflet.DistortableImage/examples/archivemosicabar.html
