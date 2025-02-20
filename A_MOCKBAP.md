@@ -26,6 +26,10 @@ created by https://aibolem.github.io/Leaflet.DistortableImage/examples/archivemo
 
 ![image](https://github.com/user-attachments/assets/90b811c7-fcb8-44e0-847c-e0f26b6d0d58)
 
+# Permanent mapimage layout with 50% opacity @: https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html
+
+[![image](https://github.com/user-attachments/assets/df0fa7b9-a7f2-4028-9b7b-61a31857f26b)
+](https://barionleg.github.io/leaflet.control.opacity/MOCKBAPCMK.html)
 
 ___
 
