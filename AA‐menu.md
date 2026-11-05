@@ -18,6 +18,9 @@ https://aibolem.github.io/Leaflet.DistortableImage/examples/menu.md
 
 ### https://archive.org/details/@lev_george_twittquist_mirakli
 
+<img width="920" height="580" alt="image" src="https://github.com/user-attachments/assets/df7a4ead-3e21-484e-b46c-f55007bf4757" />
+
+
 https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html
 
 ![image](https://github.com/user-attachments/assets/636ddd02-e141-499c-bf8b-00cf492d0d6b)
