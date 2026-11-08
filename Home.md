@@ -1,5 +1,14 @@
 # [Welcome to the Leaflet.DistortableImage wiki!](https://github.com/aibolem/Leaflet.DistortableImage/wiki)
 
+files online:  https://archive.org/details/mapknitter-1794147881254_Paris_map_giant_tr
+
+Sänitär kollektion: https://archive.org/details/@lev_george_twittquist_mirakli
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariseli_new3.html
+
+<img width="955" height="538" alt="image" src="https://github.com/user-attachments/assets/283d9c14-205c-4672-8a67-fc497d13e476" />
+
+
 https://aibolem.github.io/Leaflet.DistortableImage/examples/
 
 OBS! justeringen pågår ...
