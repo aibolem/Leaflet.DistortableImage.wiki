@@ -6,7 +6,10 @@ Sänitär kollektion: https://archive.org/details/@lev_george_twittquist_mirakli
 
 https://aibolem.github.io/Leaflet.DistortableImage/examples/pariseli_new3.html
 
-<img width="955" height="538" alt="image" src="https://github.com/user-attachments/assets/283d9c14-205c-4672-8a67-fc497d13e476" />
+<img width="920" height="580" alt="image" src="https://github.com/user-attachments/assets/016ecd9e-50bc-414c-9c8d-710bfd49d638" />
+
+
+<!--<img width="955" height="538" alt="image" src="https://github.com/user-attachments/assets/283d9c14-205c-4672-8a67-fc497d13e476" />-->
 
 
 https://aibolem.github.io/Leaflet.DistortableImage/examples/
