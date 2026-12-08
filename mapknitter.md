@@ -1,5 +1,4 @@
-[Welcome to the mapknitter wiki!
-](https://github.com/aibolem/mapknitter/wiki/)
+[Welcome to the mapknitter wiki!](https://github.com/aibolem/mapknitter/wiki/)
 
 20250218 heute meine mutters geburtstag, sie würden 91 sein! Zum der Mutter gewidmet! Så väl i mitt multikulturellt Vinstitutfamiljet, då flera unklar och tanter var språkfylologer hos Indiska, Pesiska, Rysska, Tysska, Engelska, Sumeriska, Nordisc och mm enad språckdialeckter ... frau mutter var just Tyskveten. Av mig uPpfint att så väl ÖSTERIKET eller AUSTEREICH = [Automatiska SPEECH TÅLKNING ERREICHT och på de andra planeter: AUS TER E ICH], då deitslän eller DER BUNDESREPUBLIC DEUTCHLAND släktning av Vindespubliket jag känner bra med mitt käraste 'vikarie' kusinan jag skulle ville bli hennes riddarhäst, typ: "mе mимакролебс чими мерæн"ი, vilket missat de jour u₽pdate så kallade "Promenad till RiM" ... om hon skulle även blev Fredmakaren i MOCKBAP stad av Mocikvawebb ... från MozZARTZ, läckaren med classiskt mocik ... 
 
