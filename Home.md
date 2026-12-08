@@ -11,12 +11,51 @@ https://aibolem.github.io/Leaflet.DistortableImage/examples/pariseli_new3.html
 ___
 ___
 
-# förra detta verk
+# links förra detta verk
 
 <!--<img width="955" height="538" alt="image" src="https://github.com/user-attachments/assets/283d9c14-205c-4672-8a67-fc497d13e476" />-->
 
+base link for London map:  https://aibolem.github.io/Leaflet.DistortableImage/examples/
 
-https://aibolem.github.io/Leaflet.DistortableImage/examples/
+original repo links:
+
+https://aibolem.github.io/Leaflet.DistortableImage/assets/icons/symbol/sprite.symbol.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/select.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/export.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/index.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/index.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/debug/pixelorigin.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/local.html
+
+<img width="511" height="118" alt="image" src="https://github.com/user-attachments/assets/6c203c97-d464-4fa7-b95d-2e4215ea6bb7" />
+
+https://archive.org/embed/help-upload-overview
+
+<img width="328" height="215" alt="image" src="https://github.com/user-attachments/assets/8b27aaa2-af9c-4714-9eda-14d9c44a01ad" />
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/listeners.html
+
+
+
+
+
+Aibolem created links:
+
+link for Paris map: https://aibolem.github.io/Leaflet.DistortableImage/examples/archiveparlis.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect.html
+
+
+
+
 
 OBS! justeringen pågår ...
 
