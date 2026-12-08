@@ -1,5 +1,7 @@
 # [Welcome to the Leaflet.DistortableImage wiki!](https://github.com/aibolem/Leaflet.DistortableImage/wiki)
 
+lokalt:   G:\Clones_github\dbrein-main\dbrein-main\images\mapknitter_files_from_webarchiv
+
 files online:  https://archive.org/details/mapknitter-1794147881254_Paris_map_giant_tr
 
 Sänitär kollektion: https://archive.org/details/@lev_george_twittquist_mirakli
