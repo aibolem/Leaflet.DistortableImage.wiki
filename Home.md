@@ -19,6 +19,8 @@ base link for London map:  https://aibolem.github.io/Leaflet.DistortableImage/ex
 
 original repo links:
 
+svg sprite symbol
+
 https://aibolem.github.io/Leaflet.DistortableImage/assets/icons/symbol/sprite.symbol.html
 
 https://aibolem.github.io/Leaflet.DistortableImage/examples/select.html
@@ -41,17 +43,91 @@ https://archive.org/embed/help-upload-overview
 
 https://aibolem.github.io/Leaflet.DistortableImage/examples/listeners.html
 
+https://aibolem.github.io/Leaflet.DistortableImage/examples/export.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/index.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/mapknitter.html
 
 
 
-
-Aibolem created links:
+# Aibolem created links:
 
 link for Paris map: https://aibolem.github.io/Leaflet.DistortableImage/examples/archiveparlis.html
 
 https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html
 
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archiveII.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archiveblondon.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archivemosicabar.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archiveparlis.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archives.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/dbarp.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/dbarp2.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/dbarp3.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/list.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/list.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/list1.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/listo.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/listop.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/listopno.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/listopno2.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/listop.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/localc.html
+
+<img width="706" height="299" alt="image" src="https://github.com/user-attachments/assets/63fea4ed-2ae7-425b-902b-ac3887529f26" />
+
 https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect2.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect3_2.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselect5.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariseli_new.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariseli_new2.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariseli_new3.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariseli_new5.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariseli_new3.html
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/pariselis.html
+
+<img width="441" height="273" alt="image" src="https://github.com/user-attachments/assets/947a13be-53e6-4025-80b9-4ead4e1e8687" />
+
+under layeer
+
+<img width="357" height="222" alt="image" src="https://github.com/user-attachments/assets/0876ae02-0c7b-4251-afed-49ba64ddc80a" />
+
+
+
+
+## not well funktion links: 
+
+https://aibolem.github.io/Leaflet.DistortableImage/gindex.html
+
 
 
 
